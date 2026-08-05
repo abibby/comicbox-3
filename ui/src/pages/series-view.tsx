@@ -382,14 +382,12 @@ function BookGroup(props: BookGroupProps) {
     const toggleOpen = useCallback(() => setOpen(o => !o), [])
     return (
         <div>
-            <div class={styles.bookGroupHeader}>
-                <button onClick={toggleOpen}>
-                    {open ? <ChevronUp /> : <ChevronDown />}
-                </button>
+            <button class={styles.bookGroupHeader} onClick={toggleOpen}>
+                {open ? <ChevronUp /> : <ChevronDown />}
                 <span>
                     {start} - {end}
                 </span>
-            </div>
+            </button>
             {open && (
                 <BookList
                     scroll='vertical'

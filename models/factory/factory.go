@@ -30,10 +30,11 @@ var (
 	})
 	Book = dbtest.NewFactory(func(tx database.DB) *models.Book {
 		return &models.Book{
-			ID:      uuid.New(),
-			Title:   faker.Word(),
-			Chapter: option.Some(math.Floor(rand.Float64() * 1000)),
-			Volume:  option.Some(math.Floor(rand.Float64() * 1000)),
+			ID:           uuid.New(),
+			Title:        faker.Word(),
+			Chapter:      option.Some(math.Floor(rand.Float64() * 1000)),
+			Volume:       option.Some(math.Floor(rand.Float64() * 1000)),
+			DownloadSize: 1, // Synthetic books have no archive to calculate a size from.
 		}
 	})
 	UserBook = dbtest.NewFactory(func(tx database.DB) *models.UserBook {

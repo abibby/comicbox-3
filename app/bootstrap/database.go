@@ -4,6 +4,7 @@ import (
 	"context"
 	"database/sql"
 	"path"
+	"sync"
 
 	"abibby.com/comicbox/models"
 	"github.com/mattn/go-sqlite3"
@@ -13,7 +14,7 @@ import (
 
 const DriverName = "sqlite3_custom"
 
-func SetupDatabase(ctx context.Context) error {
+var registerDatabaseDriver = sync.OnceFunc(func() {
 	dialects.Register(DriverName, sqlite.New)
 	sql.Register(DriverName, &sqlite3.SQLiteDriver{
 		ConnectHook: func(conn *sqlite3.SQLiteConn) error {
@@ -26,6 +27,9 @@ func SetupDatabase(ctx context.Context) error {
 			return nil
 		},
 	})
+})
 
+func SetupDatabase(ctx context.Context) error {
+	registerDatabaseDriver()
 	return nil
 }

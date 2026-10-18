@@ -52,8 +52,10 @@ func TestBook_save(t *testing.T) {
 		assert.False(t, us[0].LatestBookID.Valid)
 
 		book := &models.Book{
-			ID:         uuid.New(),
-			SeriesSlug: seriesSlug,
+			ID:           uuid.New(),
+			SeriesSlug:   seriesSlug,
+			Pages:        []*models.Page{{}, {}},
+			DownloadSize: 1,
 		}
 		model.MustSaveContext(ctx, tx, book)
 

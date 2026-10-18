@@ -6,6 +6,7 @@ import (
 
 	"abibby.com/comicbox/app/bootstrap"
 	"abibby.com/comicbox/app/deps"
+	"abibby.com/comicbox/config"
 	"abibby.com/comicbox/database"
 	"abibby.com/comicbox/database/migrations"
 	"abibby.com/comicbox/models"
@@ -18,7 +19,10 @@ import (
 )
 
 var r = dbtest.NewRunner(func() (*sqlx.DB, error) {
-	ctx := context.Background()
+	ctx := di.TestDependencyProviderContext()
+	di.RegisterSingleton(ctx, func() *config.Config {
+		return &config.Config{LibraryPath: "/library/"}
+	})
 	err := bootstrap.SetupDatabase(ctx)
 	if err != nil {
 		return nil, err
@@ -28,11 +32,12 @@ var r = dbtest.NewRunner(func() (*sqlx.DB, error) {
 	if err != nil {
 		return nil, err
 	}
-	database.SetTestDB(db)
-	err = migrations.Use().Up(context.Background(), db)
+	err = migrations.Use().Up(ctx, db)
 	if err != nil {
+		_ = db.Close()
 		return nil, err
 	}
+	database.SetTestDB(db)
 	return db, nil
 })
 

@@ -5,8 +5,8 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/abibby/comicbox-3/config"
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/config"
+	"abibby.com/comicbox/models"
 	"github.com/agnivade/levenshtein"
 	"golang.org/x/text/unicode/norm"
 )

@@ -9,8 +9,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/abibby/comicbox-3/database"
-	"github.com/abibby/comicbox-3/server/validate"
+	"abibby.com/comicbox/database"
+	"abibby.com/comicbox/server/validate"
 	salusadb "gosalusa.com/database"
 	"gosalusa.com/database/builder"
 	"gosalusa.com/database/hooks"

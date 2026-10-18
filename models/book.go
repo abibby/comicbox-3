@@ -9,7 +9,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/abibby/comicbox-3/server/router"
+	"abibby.com/comicbox/server/router"
 	"github.com/google/uuid"
 	"gosalusa.com/clog"
 	salusadb "gosalusa.com/database"

@@ -3,8 +3,8 @@ package models
 import (
 	"context"
 
-	"github.com/abibby/comicbox-3/app/providers"
-	"github.com/abibby/comicbox-3/server/auth"
+	"abibby.com/comicbox/app/providers"
+	"abibby.com/comicbox/server/auth"
 	"gosalusa.com/database/builder"
 	"gosalusa.com/database/jsoncolumn"
 	"gosalusa.com/database/model"

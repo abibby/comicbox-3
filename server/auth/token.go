@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/abibby/comicbox-3/config"
+	"abibby.com/comicbox/config"
 	"github.com/golang-jwt/jwt/v4"
 	"github.com/google/uuid"
 	"gosalusa.com/auth"

@@ -12,9 +12,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/abibby/comicbox-3/database"
-	"github.com/abibby/comicbox-3/models"
-	salusadb "gosalusa.com/database"
+	"abibby.com/comicbox/database"
+	"abibby.com/comicbox/models"
 	"gosalusa.com/di"
 	"gosalusa.com/extra/sets"
 	"gosalusa.com/kernel"

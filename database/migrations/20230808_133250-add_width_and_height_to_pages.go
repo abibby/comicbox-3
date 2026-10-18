@@ -6,7 +6,7 @@ import (
 	"image"
 	"log"
 
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/models"
 	"gosalusa.com/database"
 	"gosalusa.com/database/migrate"
 	"gosalusa.com/database/model"

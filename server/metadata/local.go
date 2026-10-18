@@ -5,8 +5,8 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/server/auth"
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/server/auth"
 	"github.com/google/uuid"
 	"github.com/jmoiron/sqlx"
 	"gosalusa.com/database/builder"

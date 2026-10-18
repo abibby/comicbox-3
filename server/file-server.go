@@ -11,7 +11,7 @@ import (
 	"path"
 	"text/template"
 
-	"github.com/abibby/comicbox-3/config"
+	"abibby.com/comicbox/config"
 	"gosalusa.com/clog"
 	"gosalusa.com/di"
 )

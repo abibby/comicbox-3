@@ -1,4 +1,4 @@
-module github.com/abibby/comicbox-3
+module abibby.com/comicbox
 
 go 1.27.0
 

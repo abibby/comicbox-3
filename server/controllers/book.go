@@ -18,8 +18,8 @@ import (
 
 	_ "golang.org/x/image/webp"
 
-	"github.com/abibby/comicbox-3/database"
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/database"
+	"abibby.com/comicbox/models"
 	"github.com/go-openapi/spec"
 	"github.com/google/uuid"
 	"github.com/jmoiron/sqlx"

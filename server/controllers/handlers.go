@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/abibby/comicbox-3/services/atom"
+	"abibby.com/comicbox/services/atom"
 	"github.com/go-openapi/spec"
 	"gosalusa.com/clog"
 	"gosalusa.com/openapidoc"

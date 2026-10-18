@@ -19,9 +19,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/abibby/comicbox-3/app/events"
-	"github.com/abibby/comicbox-3/database"
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/app/events"
+	"abibby.com/comicbox/database"
+	"abibby.com/comicbox/models"
 	"github.com/google/uuid"
 	"github.com/jmoiron/sqlx"
 	"github.com/pkg/errors"

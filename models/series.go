@@ -7,9 +7,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/abibby/comicbox-3/app/providers"
-	"github.com/abibby/comicbox-3/database"
-	"github.com/abibby/comicbox-3/server/router"
+	"abibby.com/comicbox/app/providers"
+	"abibby.com/comicbox/database"
+	"abibby.com/comicbox/server/router"
 	salusadb "gosalusa.com/database"
 	"gosalusa.com/database/builder"
 	"gosalusa.com/database/hooks"

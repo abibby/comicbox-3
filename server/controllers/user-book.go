@@ -3,9 +3,9 @@ package controllers
 import (
 	"context"
 
-	"github.com/abibby/comicbox-3/database"
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/server/auth"
+	"abibby.com/comicbox/database"
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/server/auth"
 	"github.com/google/uuid"
 	"github.com/jmoiron/sqlx"
 	"github.com/pkg/errors"

@@ -3,7 +3,7 @@ package migrations
 import (
 	"context"
 
-	"github.com/abibby/comicbox-3/config"
+	"abibby.com/comicbox/config"
 	"gosalusa.com/database"
 	"gosalusa.com/database/migrate"
 	"gosalusa.com/database/schema"

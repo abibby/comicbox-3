@@ -1,7 +1,7 @@
 package controllers_test
 
 import (
-	_ "github.com/abibby/comicbox-3/server"
+	_ "abibby.com/comicbox/server"
 )
 
 // func TestSeries(t *testing.T) {

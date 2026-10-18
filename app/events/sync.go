@@ -3,7 +3,7 @@ package events
 import (
 	"context"
 
-	"github.com/abibby/comicbox-3/config"
+	"abibby.com/comicbox/config"
 	"gosalusa.com/di"
 	"gosalusa.com/event"
 	"gosalusa.com/event/cron"

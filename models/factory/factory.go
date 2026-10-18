@@ -4,7 +4,7 @@ import (
 	"math"
 	"math/rand/v2"
 
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/models"
 	"github.com/go-faker/faker/v4"
 	"github.com/google/uuid"
 	"gosalusa.com/database"

@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/abibby/comicbox-3/database"
+	"abibby.com/comicbox/database"
 	"github.com/google/uuid"
 	"github.com/pkg/errors"
 	"golang.org/x/crypto/bcrypt"

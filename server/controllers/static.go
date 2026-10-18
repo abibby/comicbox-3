@@ -5,7 +5,7 @@ import (
 	"io/fs"
 	"net/http"
 
-	"github.com/abibby/comicbox-3/ui"
+	"abibby.com/comicbox/ui"
 )
 
 func StaticFiles(rw http.ResponseWriter, r *http.Request) {

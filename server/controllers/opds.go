@@ -14,8 +14,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/services/atom"
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/services/atom"
 	"github.com/jmoiron/sqlx"
 	"gosalusa.com/database"
 	salusadb "gosalusa.com/database"

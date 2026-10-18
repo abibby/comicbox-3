@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"path"
 
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/models"
 	"github.com/mattn/go-sqlite3"
 	"gosalusa.com/database/dialects"
 	"gosalusa.com/database/dialects/sqlite"

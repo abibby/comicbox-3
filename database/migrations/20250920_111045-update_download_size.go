@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/models"
 	"gosalusa.com/database"
 	"gosalusa.com/database/migrate"
 	"gosalusa.com/database/model"

@@ -1,7 +1,7 @@
 package models
 
 import (
-	"github.com/abibby/comicbox-3/server/auth"
+	"abibby.com/comicbox/server/auth"
 	"gosalusa.com/database/builder"
 )
 

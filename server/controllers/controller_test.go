@@ -8,9 +8,8 @@ import (
 	"net/http/httptest"
 	"path"
 
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/server/auth"
-	salusaauth "gosalusa.com/auth"
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/server/auth"
 )
 
 type Request struct {

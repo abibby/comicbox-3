@@ -3,7 +3,7 @@ package controllers
 import (
 	"context"
 
-	"github.com/abibby/comicbox-3/app/events"
+	"abibby.com/comicbox/app/events"
 	"gosalusa.com/event"
 	"gosalusa.com/request"
 )

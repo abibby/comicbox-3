@@ -3,7 +3,7 @@ package models
 import (
 	"context"
 
-	"github.com/abibby/comicbox-3/app/providers"
+	"abibby.com/comicbox/app/providers"
 	"github.com/google/uuid"
 	"gosalusa.com/database/builder"
 	"gosalusa.com/database/model/modeldi"

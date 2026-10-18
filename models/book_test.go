@@ -4,9 +4,9 @@ import (
 	"context"
 	"testing"
 
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/models/factory"
-	"github.com/abibby/comicbox-3/test"
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/models/factory"
+	"abibby.com/comicbox/test"
 	"github.com/google/uuid"
 	"github.com/jmoiron/sqlx"
 	"github.com/stretchr/testify/assert"

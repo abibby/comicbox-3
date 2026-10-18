@@ -9,9 +9,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/server/controllers"
-	"github.com/abibby/comicbox-3/server/metadata"
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/server/controllers"
+	"abibby.com/comicbox/server/metadata"
 	"gosalusa.com/database/builder"
 )
 

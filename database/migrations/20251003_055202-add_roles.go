@@ -3,8 +3,8 @@ package migrations
 import (
 	"context"
 
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/server/auth"
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/server/auth"
 	"gosalusa.com/database"
 	"gosalusa.com/database/jsoncolumn"
 	"gosalusa.com/database/migrate"

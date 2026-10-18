@@ -7,13 +7,13 @@ import (
 	"abibby.com/comicbox/models"
 	"abibby.com/comicbox/models/factory"
 	"abibby.com/comicbox/test"
-	"github.com/abibby/nulls"
-	"github.com/abibby/salusa/database/model"
-	"github.com/abibby/salusa/di"
-	"github.com/abibby/salusa/router"
 	"github.com/google/uuid"
 	"github.com/jmoiron/sqlx"
 	"github.com/stretchr/testify/assert"
+	"gosalusa.com/database/model"
+	"gosalusa.com/di"
+	"gosalusa.com/option"
+	"gosalusa.com/router"
 )
 
 func TestBook_save(t *testing.T) {
@@ -36,8 +36,8 @@ func TestBook_save(t *testing.T) {
 		factory.Book.State(func(b *models.Book) {
 			chapter++
 			b.SeriesSlug = seriesSlug
-			b.Chapter = nulls.NewFloat64(chapter)
-			b.Volume = nulls.NewFloat64(1)
+			b.Chapter = option.Some(chapter)
+			b.Volume = option.Some(1.0)
 			b.Pages = []*models.Page{{}, {}}
 			factory.UserBook.State(func(ub *models.UserBook) {
 				ub.BookID = b.ID
@@ -52,8 +52,10 @@ func TestBook_save(t *testing.T) {
 		assert.False(t, us[0].LatestBookID.Valid)
 
 		book := &models.Book{
-			ID:         uuid.New(),
-			SeriesSlug: seriesSlug,
+			ID:           uuid.New(),
+			SeriesSlug:   seriesSlug,
+			Pages:        []*models.Page{{}, {}},
+			DownloadSize: 1,
 		}
 		model.MustSaveContext(ctx, tx, book)
 

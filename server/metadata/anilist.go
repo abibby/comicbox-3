@@ -8,7 +8,7 @@ import (
 	"abibby.com/comicbox/models"
 	"abibby.com/comicbox/services/anilist"
 	htmltomarkdown "github.com/JohannesKaufmann/html-to-markdown/v2"
-	"github.com/abibby/salusa/extra/sets"
+	"gosalusa.com/extra/sets"
 )
 
 type AnilistMetaProvider struct {

@@ -8,9 +8,9 @@ import (
 	"abibby.com/comicbox/models"
 	"abibby.com/comicbox/server/auth"
 	"abibby.com/comicbox/server/controllers"
-	"github.com/abibby/salusa/request"
-	"github.com/abibby/salusa/router"
 	"github.com/jmoiron/sqlx"
+	"gosalusa.com/request"
+	"gosalusa.com/router"
 )
 
 var OPDSAuth = router.InlineMiddlewareFunc(func(w http.ResponseWriter, r *http.Request, next http.Handler) {

@@ -6,12 +6,12 @@ import (
 	"abibby.com/comicbox/database"
 	"abibby.com/comicbox/models"
 	"abibby.com/comicbox/server/auth"
-	"github.com/abibby/salusa/database/model"
-	"github.com/abibby/salusa/database/model/mixins"
-	"github.com/abibby/salusa/request"
 	"github.com/google/uuid"
 	"github.com/jmoiron/sqlx"
 	"github.com/pkg/errors"
+	"gosalusa.com/database/model"
+	"gosalusa.com/database/model/mixins"
+	"gosalusa.com/request"
 )
 
 type UserBookUpdateRequest struct {

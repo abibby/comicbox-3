@@ -2,7 +2,7 @@ package models
 
 import (
 	"abibby.com/comicbox/server/auth"
-	"github.com/abibby/salusa/database/builder"
+	"gosalusa.com/database/builder"
 )
 
 var UserScoped = &builder.Scope{

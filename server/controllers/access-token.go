@@ -9,11 +9,11 @@ import (
 
 	"abibby.com/comicbox/models"
 	"abibby.com/comicbox/server/auth"
-	"github.com/abibby/salusa/database"
-	"github.com/abibby/salusa/database/model"
-	"github.com/abibby/salusa/request"
 	"github.com/google/uuid"
 	"github.com/jmoiron/sqlx"
+	"gosalusa.com/database"
+	"gosalusa.com/database/model"
+	"gosalusa.com/request"
 )
 
 type AccessTokenIndexRequest struct {

@@ -8,9 +8,9 @@ import (
 	"abibby.com/comicbox/models"
 	"abibby.com/comicbox/server/auth"
 	"abibby.com/comicbox/server/validate"
-	"github.com/abibby/salusa/database/model"
 	"github.com/jmoiron/sqlx"
 	"github.com/pkg/errors"
+	"gosalusa.com/database/model"
 )
 
 type UserSeriesUpdateRequest struct {

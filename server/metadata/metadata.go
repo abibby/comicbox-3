@@ -5,6 +5,7 @@ import (
 	"errors"
 	"strings"
 
+	"abibby.com/comicbox/config"
 	"abibby.com/comicbox/models"
 	"github.com/agnivade/levenshtein"
 	"golang.org/x/text/unicode/norm"
@@ -82,10 +83,10 @@ type MetaProvider interface {
 	SearchSeries(ctx context.Context, name string) ([]DistanceMetadata, error)
 }
 
-func MetaProviderFactory() MetaProvider {
+func MetaProviderFactory(cfg *config.Config) MetaProvider {
 	return NewMetadataMux(
 		NewAnilistMetaProvider(),
-		NewComicVineMetaProvider(),
+		NewComicVineMetaProvider(cfg.ComicVineAPIKey),
 		NewLocalMetaProvider(),
 	)
 }

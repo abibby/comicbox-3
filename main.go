@@ -6,8 +6,8 @@ import (
 
 	"abibby.com/comicbox/app"
 	"abibby.com/comicbox/app/deps"
-	"github.com/abibby/salusa/clog"
-	"github.com/abibby/salusa/di"
+	"gosalusa.com/clog"
+	"gosalusa.com/di"
 )
 
 func main() {

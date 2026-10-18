@@ -1,7 +1,7 @@
 package controllers
 
 import (
-	"github.com/abibby/comicbox-3/app/events"
+	"abibby.com/comicbox/app/events"
 	"github.com/abibby/salusa/event"
 	"github.com/abibby/salusa/request"
 )

@@ -8,8 +8,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/abibby/comicbox-3/config"
-	"github.com/abibby/comicbox-3/server/router"
+	"abibby.com/comicbox/config"
+	"abibby.com/comicbox/server/router"
 	"github.com/abibby/nulls"
 	"github.com/abibby/salusa/clog"
 	salusadb "github.com/abibby/salusa/database"

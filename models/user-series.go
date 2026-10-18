@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/abibby/comicbox-3/database"
+	"abibby.com/comicbox/database"
 	salusadb "github.com/abibby/salusa/database"
 	"github.com/abibby/salusa/database/builder"
 	"github.com/abibby/salusa/request"

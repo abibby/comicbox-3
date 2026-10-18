@@ -7,7 +7,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/models"
 )
 
 type MetadataMux struct {

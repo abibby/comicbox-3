@@ -11,7 +11,7 @@ import (
 	"os"
 	"path"
 
-	"github.com/abibby/comicbox-3/config"
+	"abibby.com/comicbox/config"
 	"github.com/abibby/salusa/clog"
 	"github.com/abibby/salusa/router"
 )

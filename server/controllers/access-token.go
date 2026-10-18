@@ -7,8 +7,8 @@ import (
 	"encoding/hex"
 	"math/rand/v2"
 
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/server/auth"
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/server/auth"
 	"github.com/abibby/salusa/database"
 	"github.com/abibby/salusa/database/model"
 	"github.com/abibby/salusa/request"

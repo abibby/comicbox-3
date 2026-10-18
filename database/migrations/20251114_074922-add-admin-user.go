@@ -3,7 +3,7 @@ package migrations
 import (
 	"context"
 
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/models"
 	"github.com/abibby/salusa/database"
 	"github.com/abibby/salusa/database/migrate"
 	"github.com/abibby/salusa/database/model"

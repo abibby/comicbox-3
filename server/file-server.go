@@ -11,7 +11,7 @@ import (
 	"path"
 	"text/template"
 
-	"github.com/abibby/comicbox-3/config"
+	"abibby.com/comicbox/config"
 )
 
 type TemplateData struct {

@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/models"
 	"github.com/abibby/salusa/database"
 	"github.com/abibby/salusa/request"
 	"github.com/jmoiron/sqlx"

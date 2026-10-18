@@ -4,7 +4,7 @@ import (
 	"math"
 	"math/rand/v2"
 
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/models"
 	"github.com/abibby/nulls"
 	"github.com/abibby/salusa/database"
 	"github.com/abibby/salusa/database/dbtest"

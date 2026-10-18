@@ -12,9 +12,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/abibby/comicbox-3/config"
-	"github.com/abibby/comicbox-3/database"
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/config"
+	"abibby.com/comicbox/database"
+	"abibby.com/comicbox/models"
 	"github.com/abibby/nulls"
 	salusadb "github.com/abibby/salusa/database"
 	"github.com/abibby/salusa/di"

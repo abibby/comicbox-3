@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"runtime/debug"
 
-	"github.com/abibby/comicbox-3/config"
+	"abibby.com/comicbox/config"
 )
 
 type ErrorResponse struct {

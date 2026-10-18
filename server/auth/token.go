@@ -3,7 +3,7 @@ package auth
 import (
 	"time"
 
-	"github.com/abibby/comicbox-3/config"
+	"abibby.com/comicbox/config"
 	"github.com/abibby/salusa/auth"
 	"github.com/golang-jwt/jwt/v4"
 	"github.com/google/uuid"

@@ -18,8 +18,8 @@ import (
 
 	_ "golang.org/x/image/webp"
 
-	"github.com/abibby/comicbox-3/database"
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/database"
+	"abibby.com/comicbox/models"
 	"github.com/abibby/nulls"
 	"github.com/abibby/salusa/database/builder"
 	"github.com/abibby/salusa/database/model"

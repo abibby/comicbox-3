@@ -3,9 +3,9 @@ package controllers
 import (
 	"context"
 
-	"github.com/abibby/comicbox-3/database"
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/server/auth"
+	"abibby.com/comicbox/database"
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/server/auth"
 	"github.com/abibby/salusa/database/model"
 	"github.com/abibby/salusa/database/model/mixins"
 	"github.com/abibby/salusa/request"

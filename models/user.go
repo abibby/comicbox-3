@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/abibby/comicbox-3/database"
+	"abibby.com/comicbox/database"
 	"github.com/abibby/nulls"
 	salusadb "github.com/abibby/salusa/database"
 	"github.com/abibby/salusa/database/builder"

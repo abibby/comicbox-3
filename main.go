@@ -4,8 +4,8 @@ import (
 	"context"
 	"os"
 
-	"github.com/abibby/comicbox-3/app"
-	"github.com/abibby/comicbox-3/app/deps"
+	"abibby.com/comicbox/app"
+	"abibby.com/comicbox/app/deps"
 	"github.com/abibby/salusa/clog"
 	"github.com/abibby/salusa/di"
 )

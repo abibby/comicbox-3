@@ -3,7 +3,7 @@ package models_test
 import (
 	"testing"
 
-	"github.com/abibby/comicbox-3/models"
+	"abibby.com/comicbox/models"
 )
 
 func FromSeries(s *models.Series) func(us *models.UserSeries) {

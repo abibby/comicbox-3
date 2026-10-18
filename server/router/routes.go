@@ -3,7 +3,7 @@ package router
 import (
 	"context"
 
-	"github.com/abibby/comicbox-3/app/deps"
+	"abibby.com/comicbox/app/deps"
 	"github.com/abibby/salusa/router"
 )
 

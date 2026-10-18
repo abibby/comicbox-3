@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"net/url"
 
-	"github.com/abibby/comicbox-3/config"
+	"abibby.com/comicbox/config"
 )
 
 // ApiResponse represents the top-level structure of the JSON response.

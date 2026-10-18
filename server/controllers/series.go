@@ -4,9 +4,9 @@ import (
 	"context"
 	"os"
 
-	"github.com/abibby/comicbox-3/database"
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/server/auth"
+	"abibby.com/comicbox/database"
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/server/auth"
 	"github.com/abibby/nulls"
 	salusadb "github.com/abibby/salusa/database"
 	"github.com/abibby/salusa/database/builder"

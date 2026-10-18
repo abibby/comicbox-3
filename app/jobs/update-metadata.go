@@ -6,9 +6,9 @@ import (
 	"log/slog"
 	"reflect"
 
-	"github.com/abibby/comicbox-3/app/events"
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/server/metadata"
+	"abibby.com/comicbox/app/events"
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/server/metadata"
 	"github.com/abibby/salusa/database"
 	"github.com/abibby/salusa/database/model"
 	"github.com/abibby/salusa/event"

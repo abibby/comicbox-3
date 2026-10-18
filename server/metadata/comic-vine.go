@@ -5,9 +5,9 @@ import (
 	"strconv"
 	"strings"
 
+	"abibby.com/comicbox/models"
+	"abibby.com/comicbox/services/comicvine"
 	htmltomarkdown "github.com/JohannesKaufmann/html-to-markdown/v2"
-	"github.com/abibby/comicbox-3/models"
-	"github.com/abibby/comicbox-3/services/comicvine"
 )
 
 type ComicVineMetaProvider struct {

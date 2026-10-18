@@ -14,6 +14,7 @@ import (
 
 	"abibby.com/comicbox/database"
 	"abibby.com/comicbox/models"
+	salusadb "gosalusa.com/database"
 	"gosalusa.com/di"
 	"gosalusa.com/extra/sets"
 	"gosalusa.com/kernel"

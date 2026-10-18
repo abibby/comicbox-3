@@ -2,16 +2,14 @@ module abibby.com/comicbox
 
 go 1.27.0
 
-replace gosalusa.com => /home/adam/github.com/gosalusa/framework
+// replace gosalusa.com => ../../salusa/framework
 
 require (
 	github.com/JohannesKaufmann/html-to-markdown/v2 v2.5.2
 	github.com/Khan/genqlient v0.8.1
 	github.com/agnivade/levenshtein v1.2.1
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc
-	github.com/facebookgo/symwalk v0.0.0-20150726040526-42004b9f3222
 	github.com/go-faker/faker/v4 v4.1.0
-	github.com/go-kit/kit v0.13.0
 	github.com/go-openapi/spec v0.22.9
 	github.com/golang-jwt/jwt/v4 v4.5.2
 	github.com/google/uuid v1.6.0
@@ -25,19 +23,13 @@ require (
 	golang.org/x/image v0.45.0
 	golang.org/x/text v0.41.0
 	golang.org/x/time v0.15.0
-	gosalusa.com v0.26.0
+	gosalusa.com v0.30.0
 )
 
 require (
 	github.com/JohannesKaufmann/dom v0.3.1 // indirect
 	github.com/bearsoft-fi/slogloki v0.0.2 // indirect
 	github.com/dominikbraun/graph v0.23.0 // indirect
-	github.com/facebookgo/ensure v0.0.0-20200202191622-63f1cf65ac4c // indirect
-	github.com/facebookgo/stack v0.0.0-20160209184415-751773369052 // indirect
-	github.com/facebookgo/subset v0.0.0-20200203212716-c811ad88dec4 // indirect
-	github.com/facebookgo/testname v0.0.0-20150612200628-5443337c3a12 // indirect
-	github.com/go-kit/log v0.2.1 // indirect
-	github.com/go-logfmt/logfmt v0.6.1 // indirect
 	github.com/go-mail/mail v2.3.1+incompatible // indirect
 	github.com/go-openapi/jsonpointer v1.0.0 // indirect
 	github.com/go-openapi/jsonreference v1.0.0 // indirect
@@ -48,6 +40,7 @@ require (
 	github.com/go-openapi/swag/stringutils v0.29.1 // indirect
 	github.com/go-openapi/swag/typeutils v0.29.1 // indirect
 	github.com/go-openapi/swag/yamlutils v0.29.1 // indirect
+	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/lmittmann/tint v1.2.0 // indirect
 	github.com/robfig/cron/v3 v3.0.1 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect

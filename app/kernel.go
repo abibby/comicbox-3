@@ -18,6 +18,7 @@ import (
 	"github.com/go-openapi/spec"
 	"github.com/jmoiron/sqlx"
 	"gosalusa.com/clog"
+	salusadb "gosalusa.com/database"
 	"gosalusa.com/di"
 	"gosalusa.com/event"
 	"gosalusa.com/event/cron"

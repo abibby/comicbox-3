@@ -1,4 +1,4 @@
-name: CI
+name: JS Test
 on: push
 jobs:
   lint:

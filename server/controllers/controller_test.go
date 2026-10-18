@@ -10,6 +10,7 @@ import (
 
 	"abibby.com/comicbox/models"
 	"abibby.com/comicbox/server/auth"
+	salusaauth "gosalusa.com/auth"
 )
 
 type Request struct {

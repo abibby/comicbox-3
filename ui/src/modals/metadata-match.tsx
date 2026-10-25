@@ -1,4 +1,4 @@
-import { bind } from '@zwzn/spicy'
+import { bind } from '@abibby/bind'
 import { FunctionalComponent, h } from 'preact'
 import { useRoute } from 'preact-iso'
 import { useEffect, useState } from 'preact/hooks'
@@ -68,7 +68,7 @@ export const MetadataMatch: FunctionalComponent = () => {
                                 title={r.title + (current ? ' (current)' : '')}
                                 subtitle={subtitle}
                                 image={r.cover_image_url}
-                                link={bind(r.id, close)}
+                                link={bind(close, r.id)}
                                 progress={current ? 1 : 0}
                             />
                         )

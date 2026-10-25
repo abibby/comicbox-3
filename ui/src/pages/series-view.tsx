@@ -1,4 +1,4 @@
-import { bind } from '@zwzn/spicy'
+import { bind } from '@abibby/bind'
 import Dexie from 'dexie'
 import { FunctionalComponent, Fragment, h, Component } from 'preact'
 import {
@@ -359,14 +359,14 @@ function SeriesHeader({
                         (descriptionExpanded ? (
                             <button
                                 class={styles.btnDescriptionExpand}
-                                onClick={bind(false, setDescriptionExpanded)}
+                                onClick={bind(setDescriptionExpanded, false)}
                             >
                                 Less <ChevronUp />
                             </button>
                         ) : (
                             <button
                                 class={styles.btnDescriptionExpand}
-                                onClick={bind(true, setDescriptionExpanded)}
+                                onClick={bind(setDescriptionExpanded, true)}
                             >
                                 More <ChevronDown />
                             </button>

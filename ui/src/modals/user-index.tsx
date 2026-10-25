@@ -1,4 +1,4 @@
-import { bind } from '@zwzn/spicy'
+import { bind } from '@abibby/bind'
 import { FunctionalComponent, h } from 'preact'
 import { useEffect, useMemo, useState } from 'preact/hooks'
 import { userAPI } from 'src/api'
@@ -54,8 +54,8 @@ export const UserIndex: FunctionalComponent = () => {
                                 <td class={styles.buttons}>
                                     <Button
                                         onClick={bind(
-                                            encode`/user/${user.id}`,
                                             openModal,
+                                            encode`/user/${user.id}`,
                                         )}
                                     >
                                         Edit

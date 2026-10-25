@@ -1,4 +1,4 @@
-import { bind } from '@zwzn/spicy'
+import { bind } from '@abibby/bind'
 import { h } from 'preact'
 import { useEffect } from 'preact/hooks'
 import styles from 'src/components/toast.module.css'
@@ -16,7 +16,7 @@ function Toast<T>(props: ToastProps<T>) {
             <button
                 key={name}
                 class={styles.option}
-                onClick={bind(result, props.close)}
+                onClick={bind(props.close, result)}
             >
                 {name}
             </button>

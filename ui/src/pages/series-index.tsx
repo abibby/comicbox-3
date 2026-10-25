@@ -1,4 +1,4 @@
-import { bind } from '@zwzn/spicy'
+import { bind } from '@abibby/bind'
 import { ComponentChildren, Fragment, FunctionalComponent, h } from 'preact'
 import { X } from 'preact-feather'
 import { useMemo } from 'preact/hooks'
@@ -32,12 +32,12 @@ export const SeriesIndex: FunctionalComponent = () => {
     return (
         <Fragment>
             {genreFilter && (
-                <Filter onClose={bind('', setGenreFilter)}>
+                <Filter onClose={bind(setGenreFilter, '')}>
                     Genre: {genreFilter}
                 </Filter>
             )}
             {yearFilter && (
-                <Filter onClose={bind('', setYearFilter)}>
+                <Filter onClose={bind(setYearFilter, '')}>
                     Year: {yearFilter}
                 </Filter>
             )}

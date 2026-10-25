@@ -1,4 +1,4 @@
-import { bind } from '@zwzn/spicy'
+import { bind } from '@abibby/bind'
 import { createContext, FunctionalComponent, h, VNode } from 'preact'
 import { useContext, useMemo, useState } from 'preact/hooks'
 import classNames from 'src/classnames'
@@ -35,7 +35,7 @@ export const TabContainer: FunctionalComponent<TabContainerProps> = props => {
                             [styles.active]: i === activeTab,
                         })}
                         type='button'
-                        onClick={bind(i, setActiveTab)}
+                        onClick={bind(setActiveTab, i)}
                     >
                         {t.props.title}
                     </button>

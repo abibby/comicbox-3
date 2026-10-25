@@ -1,4 +1,4 @@
-import { bind, bindValue } from '@zwzn/spicy'
+import { bind, bindValue } from '@abibby/bind'
 import { FunctionalComponent, h, RefObject } from 'preact'
 import { ChevronLeft, Edit } from 'preact-feather'
 import { useCallback, useEffect, useMemo, useState } from 'preact/hooks'
@@ -118,8 +118,8 @@ export const Overlay: FunctionalComponent<OverlayProps> = props => {
                         {bookWrite && (
                             <button
                                 onClick={bind(
-                                    encode`/book/${book.id}`,
                                     openModal,
+                                    encode`/book/${book.id}`,
                                 )}
                             >
                                 <Edit />

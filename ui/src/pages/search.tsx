@@ -1,4 +1,4 @@
-import { bindValue } from '@zwzn/spicy'
+import { bindValue } from '@abibby/bind'
 import Fuse from 'fuse.js'
 import { Fragment, h, JSX } from 'preact'
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks'

@@ -1,6 +1,7 @@
 /* eslint-disable no-restricted-imports */
 import { resolve } from 'path'
-import { defineConfig, loadEnv, UserConfig } from 'vite'
+import { loadEnv } from 'vite'
+import { defineConfig } from 'vitest/config'
 import preact from '@preact/preset-vite'
 import buildAssetPlugin from './lib/build-assets-plugin'
 import cssModuleTypes from './lib/css-module-types'
@@ -10,7 +11,7 @@ import constantsPlugin from './lib/constants-plugin'
 import screenshotList from './res/screenshots/index.json'
 import { Screenshot } from 'lib/webmanifest'
 
-export default defineConfig(({ mode }): UserConfig => {
+export default defineConfig(({ mode }) => {
     const env = {
         ...process.env,
         ...loadEnv(mode, resolve(__dirname, '..')),

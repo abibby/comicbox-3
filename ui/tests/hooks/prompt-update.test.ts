@@ -1,9 +1,8 @@
-import { vi, describe, test, expect, beforeEach, Mock } from 'vitest'
+import { vi, describe, test, expect, beforeEach, afterEach, Mock } from 'vitest'
 import { renderHook, waitFor, act } from '@testing-library/preact'
 import { usePromptUpdate } from 'src/hooks/prompt-update'
 import { openToast } from 'src/components/toast'
 import { splitPromise } from 'src/util'
-import { afterEach } from 'node:test'
 
 vi.mock('src/components/toast', () => ({
     openToast: vi.fn(() => Promise.resolve()),

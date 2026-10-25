@@ -7,7 +7,7 @@ import { openToast } from 'src/components/toast'
 import { AccessToken } from 'src/models'
 import styles from 'src/modals/user-index.module.css'
 import { Input } from 'src/components/form/input'
-import { bind } from '@zwzn/spicy'
+import { bind } from '@abibby/bind'
 
 export const AccessTokenList: FunctionalComponent = () => {
     const [accessTokens, setAccessTokens] = useState<AccessToken[]>()
@@ -66,8 +66,8 @@ export const AccessTokenList: FunctionalComponent = () => {
                                 <td>
                                     <Button
                                         onClick={bind(
-                                            token.id,
                                             deleteAccessToken,
+                                            token.id,
                                         )}
                                     >
                                         Delete

@@ -71,7 +71,9 @@ export default async function manifestPlugin(
     }
 }
 
-async function multiFavicons(options: Options): Promise<FaviconResponse> {
+async function multiFavicons(
+    options: Options,
+): Promise<Pick<FaviconResponse, 'html' | 'files' | 'images'>> {
     const faviconOptions: FaviconOptions = {
         appName: options.name,
         appShortName: options.short_name,

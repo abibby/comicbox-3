@@ -1,4 +1,4 @@
-import { bindValue } from '@zwzn/spicy'
+import { bindValue } from '@abibby/bind'
 import { ComponentChildren, FunctionalComponent, h, JSX } from 'preact'
 import { FeatherProps } from 'preact-feather/dist/types'
 import classNames, { Argument } from 'src/classnames'

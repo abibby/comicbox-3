@@ -11,7 +11,7 @@ import styles from 'src/pages/settings.module.css'
 import { RadioButton, RadioButtonGroup } from 'src/components/form/radio-button'
 import { useLocation } from 'preact-iso'
 import { openModal } from 'src/components/modal-controller'
-import { bind } from '@zwzn/spicy'
+import { bind } from '@abibby/bind'
 import { metadataSync } from 'src/api/metadata'
 
 function useLogoutAndRoute() {
@@ -63,11 +63,11 @@ export const Settings: FunctionalComponent = () => {
         <div class={styles.settings}>
             <section>
                 <h3>Account</h3>
-                <Button onClick={bind('/change-password', openModal)}>
+                <Button onClick={bind(openModal, '/change-password')}>
                     Change Password
                 </Button>
                 <Button onClick={logoutAndRoute}>Logout</Button>
-                <Button onClick={bind(`/access-token`, openModal)}>
+                <Button onClick={bind(openModal, `/access-token`)}>
                     Access Tokens
                 </Button>
             </section>
@@ -102,7 +102,7 @@ export const Settings: FunctionalComponent = () => {
                         <Button onClick={generateToken}>Invite User</Button>
                     )}
                     {scopeAdmin && (
-                        <Button onClick={bind(`/user`, openModal)}>
+                        <Button onClick={bind(openModal, `/user`)}>
                             View Users
                         </Button>
                     )}

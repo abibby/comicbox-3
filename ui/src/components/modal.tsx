@@ -1,4 +1,4 @@
-import { bind } from '@zwzn/spicy'
+import { bind } from '@abibby/bind'
 import { ComponentChild, Fragment, FunctionalComponent, h } from 'preact'
 import styles from 'src/components/modal.module.css'
 import { useModal } from 'src/components/modal-controller'
@@ -13,7 +13,7 @@ export const Modal: FunctionalComponent = props => {
                 class={classNames(styles.screen, {
                     [styles.closing]: modal.closing,
                 })}
-                onClick={bind(undefined, modal.close)}
+                onClick={bind(modal.close, undefined)}
             />
             <div
                 class={classNames(styles.modal, {
@@ -47,7 +47,7 @@ export const ModalHead: FunctionalComponent = props => {
                 <button
                     class={styles.close}
                     type='button'
-                    onClick={bind(undefined, close)}
+                    onClick={bind(close, undefined)}
                 >
                     close
                 </button>

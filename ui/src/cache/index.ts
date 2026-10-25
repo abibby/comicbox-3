@@ -105,32 +105,40 @@ export function useCached<
     wait,
 }: CacheOptions<T, TRequest>): T[] | null {
     const [items, setItems] = useState<T[] | null>(null)
-    useEventListener(
-        cacheEventTarget,
-        'update',
-        (e: UpdateEvent) => {
-            if (wait) {
-                return
-            }
+    useEffect(() => {
+        if (wait) {
+            return
+        }
 
+        let active = true
+        let latestRead = 0
+        const readCache = () => {
+            const read = ++latestRead
+            void cache(request).then(values => {
+                // A slower read must not replace a newer refresh or another list.
+                if (active && read === latestRead) {
+                    setItems(values)
+                }
+            })
+        }
+        const onUpdate = (e: UpdateEvent) => {
             if (
                 e.list !== fullListName(table, listName) &&
                 e.list !== undefined
             ) {
                 return
             }
-            void cache(request).then(setItems)
-        },
-        [cache, ...Object.values(request), wait],
-    )
-
-    useEffect(() => {
-        if (wait) {
-            return
+            readCache()
         }
 
-        void cache(request).then(setItems)
+        cacheEventTarget.addEventListener('update', onUpdate)
+        readCache()
         void updateList(listName, request, table, network)
+
+        return () => {
+            active = false
+            cacheEventTarget.removeEventListener('update', onUpdate)
+        }
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [listName, ...Object.values(request), table, network, cache, wait])
 

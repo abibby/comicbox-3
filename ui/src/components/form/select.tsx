@@ -1,4 +1,4 @@
-import { bindValue } from '@zwzn/spicy'
+import { bindValue } from '@abibby/bind'
 import { FunctionalComponent, h } from 'preact'
 import {
     FormElement,

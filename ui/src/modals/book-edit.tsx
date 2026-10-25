@@ -1,4 +1,4 @@
-import { bind, bindValue } from '@zwzn/spicy'
+import { bind, bindValue } from '@abibby/bind'
 import classNames from 'classnames'
 import { FunctionalComponent, h } from 'preact'
 import { useCallback, useEffect, useMemo, useState } from 'preact/hooks'
@@ -336,7 +336,7 @@ const PageThumb: FunctionalComponent<PageThumbProps> = props => {
                     name='page.type'
                     value={props.page.type}
                     onInput={bindValue(
-                        bind(props.page.index, props.onPageTypeChange),
+                        bind(props.onPageTypeChange, props.page.index),
                     )}
                 >
                     {pageTypeOptions.map(([value, title]) => (

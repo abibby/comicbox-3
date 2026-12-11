@@ -13,6 +13,7 @@ import { useLocation } from 'preact-iso'
 import { openModal } from 'src/components/modal-controller'
 import { bind } from '@abibby/bind'
 import { metadataSync } from 'src/api/metadata'
+import { useNetworkState } from 'src/context/network-context'
 
 function useLogoutAndRoute() {
     const { route } = useLocation()
@@ -46,6 +47,7 @@ export const Settings: FunctionalComponent = () => {
     const scopeBookSync = useHasScope('book:sync')
     const scopeSeriesWrite = useHasScope('series:write')
     const scopeAdmin = useHasScope('series:write')
+    const netStats = useNetworkState()
 
     /*
      settings
@@ -108,6 +110,9 @@ export const Settings: FunctionalComponent = () => {
                     )}
                     <div class={styles.buildVersion}>
                         ComicBox {BUILD_VERSION}
+                    </div>
+                    <div class={styles.buildVersion}>
+                        Ping {netStats.pingMs}ms
                     </div>
                 </section>
             )}

@@ -11,6 +11,7 @@ import { addRespondListener } from 'src/message'
 import { Mutex } from 'async-mutex'
 import 'src/cache/book'
 import 'src/cache/series'
+import { useNetworkState } from 'src/context/network-context'
 
 interface SyncManager {
     getTags(): Promise<string[]>
@@ -257,20 +258,8 @@ export async function persist(
 }
 
 export function useOnline(): boolean {
-    const [online, setOnline] = useState(navigator.onLine)
-    useEffect(() => {
-        const setOnlineTrue = () => setOnline(true)
-        const setOnlineFalse = () => setOnline(false)
-
-        window.addEventListener('online', setOnlineTrue)
-        window.addEventListener('offline', setOnlineFalse)
-        return () => {
-            window.removeEventListener('online', setOnlineTrue)
-            window.removeEventListener('offline', setOnlineFalse)
-        }
-    }, [setOnline])
-
-    return online
+    const netState = useNetworkState()
+    return netState.network && netState.server
 }
 
 export async function deleteBook(

@@ -87,6 +87,7 @@ func InitRouter(r *router.Router) {
 	}))
 
 	r.Group("/api", func(r *router.Router) {
+		r.Get("/health", controllers.Health).Name("health")
 
 		r.Get("/series", scoped(controllers.SeriesIndex, auth.ScopeBookIndex)).Name("series.index")
 		r.Post("/series/{slug}", scoped(controllers.SeriesUpdate, auth.ScopeSeriesWrite)).Name("series.update")

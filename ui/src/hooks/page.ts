@@ -5,7 +5,7 @@ import { Book, Page, Series } from 'src/models'
 export function usePageURL(
     model: Book | Series | Page | null,
     page?: number,
-    { thumbnail = false, encode = false } = {},
+    { thumbnail = false, encode = false, height = 0, width = 0 } = {},
 ): string | undefined {
     const [url, setURL] = useState<string | undefined>(undefined)
     useEffect(() => {
@@ -13,9 +13,9 @@ export function usePageURL(
             setURL(undefined)
             return
         }
-        void pageURL(model, page, { thumbnail, encode }).then(pURL =>
-            setURL(pURL),
+        void pageURL(model, page, { thumbnail, encode, height, width }).then(
+            pURL => setURL(pURL),
         )
-    }, [model, page, thumbnail, encode])
+    }, [model, page, thumbnail, encode, height, width])
     return url
 }

@@ -161,7 +161,7 @@ export async function getAuthImageToken(): Promise<string | null> {
 export async function pageURL(
     model: Book | Series | Page,
     page?: number,
-    { thumbnail = false, encode = false } = {},
+    { thumbnail = false, encode = false, height = 0, width = 0 } = {},
 ): Promise<string> {
     let u: URL
     if ('url' in model) {
@@ -194,6 +194,14 @@ export async function pageURL(
 
     if (encode) {
         u.searchParams.set('encode', 'true')
+    }
+
+    if (height > 0) {
+        u.searchParams.set('height', String(height))
+    }
+
+    if (width > 0) {
+        u.searchParams.set('width', String(width))
     }
     return u.toString().replace(/^https?:/, '')
 }

@@ -18,6 +18,7 @@ import { UserIndex } from 'src/modals/user-index'
 import { UserEdit } from 'src/modals/user-edit'
 import { changePage } from 'src/history'
 import { AccessTokenList } from 'src/modals/access-token-list'
+import { NetworkProvider } from 'src/context/network-context'
 
 function hideShell(route: RouteDef): boolean {
     return 'noshell' in route && route.noshell
@@ -45,44 +46,49 @@ function ShellPages() {
 
 function Main() {
     return (
-        <LocationProvider>
-            <ErrorBoundary>
-                <Router onRouteChange={changePage}>
-                    {nonShellRoutes.map(r => (
-                        <Route
-                            key={r.path}
-                            path={r.path}
-                            component={r.component}
-                        />
-                    ))}
-                    <Route path='/' component={ShellPages} />
-                    <Route path='/*' component={ShellPages} />
-                </Router>
-                <ToastController />
-                <ContextMenuController />
-                <ModalController>
-                    <Router>
-                        <Route
-                            path='/change-password'
-                            component={ChangePasswordModal}
-                        />
-                        <Route path='/series/:series' component={EditSeries} />
-                        <Route path='/book/:book' component={EditBook} />
-                        <Route path='/book/:book/*' component={EditBook} />
-                        <Route path='/user' component={UserIndex} />
-                        <Route path='/user/:user' component={UserEdit} />
-                        <Route
-                            path='/metadata/:slug'
-                            component={MetadataMatch}
-                        />
-                        <Route
-                            path='/access-token'
-                            component={AccessTokenList}
-                        />
+        <NetworkProvider>
+            <LocationProvider>
+                <ErrorBoundary>
+                    <Router onRouteChange={changePage}>
+                        {nonShellRoutes.map(r => (
+                            <Route
+                                key={r.path}
+                                path={r.path}
+                                component={r.component}
+                            />
+                        ))}
+                        <Route path='/' component={ShellPages} />
+                        <Route path='/*' component={ShellPages} />
                     </Router>
-                </ModalController>
-            </ErrorBoundary>
-        </LocationProvider>
+                    <ToastController />
+                    <ContextMenuController />
+                    <ModalController>
+                        <Router>
+                            <Route
+                                path='/change-password'
+                                component={ChangePasswordModal}
+                            />
+                            <Route
+                                path='/series/:series'
+                                component={EditSeries}
+                            />
+                            <Route path='/book/:book' component={EditBook} />
+                            <Route path='/book/:book/*' component={EditBook} />
+                            <Route path='/user' component={UserIndex} />
+                            <Route path='/user/:user' component={UserEdit} />
+                            <Route
+                                path='/metadata/:slug'
+                                component={MetadataMatch}
+                            />
+                            <Route
+                                path='/access-token'
+                                component={AccessTokenList}
+                            />
+                        </Router>
+                    </ModalController>
+                </ErrorBoundary>
+            </LocationProvider>
+        </NetworkProvider>
     )
 }
 
